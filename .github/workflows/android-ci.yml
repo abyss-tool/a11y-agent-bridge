@@ -44,7 +44,7 @@ jobs:
       - name: Assemble debug + release AAR
         run: gradle :bridge:assembleDebug :bridge:assembleRelease --stacktrace --no-daemon
 
-      - name: Unit tests (JVM: selector / locator / serializer / runtime tuning / ROM profiles)
+      - name: "Unit tests (JVM: selector / locator / serializer / runtime tuning / ROM profiles)"
         run: gradle :bridge:testDebugUnitTest --stacktrace --no-daemon
 
       - name: Lint
